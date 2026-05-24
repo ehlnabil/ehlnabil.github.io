@@ -1,0 +1,14 @@
+/* Custom design tokens */
+
+@theme {
+    /*
+    --font-primary: ;
+    --font-secondary: ;
+    */
+    --color-background: #fff;
+    --color-surface-primary: #fff;
+    --color-surface-secondary: #fff;
+    --color-primary: #fff;
+    --color-secondary: #fff;
+}
+
